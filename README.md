@@ -6,7 +6,7 @@ A modernized, responsive, and elegant personal portfolio website built with HTML
 
 - **Modern Glassmorphism & Tailwind CSS**: Upgraded the entire site to a clean, light-themed aesthetic using Tailwind CSS utility classes. It features frosted glassmorphism effects, a refined indigo/violet gradient palette, and seamless scroll animations.
 - **Mac-like Floating Dock**: Replaced the traditional navbar with an elegant, responsive floating dock at the bottom of the screen. It features hover micro-animations and quick access to sections, email, and social links.
-- **Updated Professional Roles**: Added experience as an **SAP ABAP Consultant Intern** at **Abeam Consulting Indonesia** and Business Analyst at **PT. Cipta Integrasi Nusantara**.
+- **Updated Professional Roles**: Added experience as a **Graduate Intern - IT Controls, AI, Data & Data Analytics** at **Deloitte Indonesia**, **SAP ABAP Consultant Intern** at **Abeam Consulting Indonesia**, and roles at **PT. Phincon** & **PT. Cipta Integrasi Nusantara**.
 - **Redesigned Sections**:
   - **Unified Headers**: Consistent pill-badge styling for all major section headers (Education, Portfolio, Profile, Contact).
   - **Profile & Skills**: Clean tag-chip system, color-coded and organized by proficiency (Expert to Beginner).

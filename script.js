@@ -278,6 +278,7 @@ function initTypingEffect() {
   const typedTextElement = document.getElementById('typedText');
   if (typedTextElement) {
     const roles = [
+      'IT Controls & Analytics',
       'IT Consultant',
       'SAP Certified Associate',
       'Business Analyst',

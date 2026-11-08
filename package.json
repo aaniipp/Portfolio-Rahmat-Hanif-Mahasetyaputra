@@ -1,0 +1,17 @@
+{
+  "name": "rahmat-portfolio-site",
+  "version": "1.0.0",
+  "description": "Rahmat Hanif Mahasetyaputra Personal Portfolio Website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "portfolio",
+    "tailwind",
+    "javascript"
+  ],
+  "author": "Rahmat Hanif Mahasetyaputra",
+  "license": "ISC"
+}
+
