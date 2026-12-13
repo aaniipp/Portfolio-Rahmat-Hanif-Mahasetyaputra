@@ -11,6 +11,10 @@
   --orb-2: #2563eb;
   --orb-3: #0891b2;
   --orb-4: #9333ea;
+
+  /* Smallest text sizes allowed (polish: readability on phones) */
+  --fs-meta: 0.75rem;   /* 12px: dates, locations, group labels */
+  --fs-badge: 0.6875rem; /* 11px: badges, chips, tags */
 }
 
 /* Base */
@@ -181,7 +185,7 @@ body::before {
   font-family: 'Inter', sans-serif;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #9ca3af;
+  color: #6b7280;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -237,8 +241,9 @@ body::before {
 
 /* Social buttons */
 .home-social-btn {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
+  color: #4b5563;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -326,7 +331,8 @@ body::before {
 }
 
 .chip-icon {
-  font-size: 1rem;
+  display: inline-flex;
+  color: #d97706;
 }
 
 /* Scroll indicator */
@@ -362,7 +368,13 @@ body::before {
 
 @media (max-width: 480px) {
   .home-photo-wrapper { width: 220px; height: 250px; }
+  /* Fit the three stats inside the content width instead of bleeding to the screen edge */
+  .home-stats { gap: 12px !important; justify-content: space-between; }
 }
+
+/* Keep the last content clear of the floating dock (bottom offset + dock height + breathing room) */
+body { padding-bottom: 96px; }
+@media (min-width: 1024px) { body { padding-bottom: 112px; } }
 
 @keyframes float {
   0%, 100% {
@@ -598,7 +610,7 @@ header.scrolled {
   font-family: 'Inter', sans-serif;
   font-weight: 400;
   font-size: 0.78rem;
-  color: #9ca3af;
+  color: #6b7280;
   line-height: 1;
 }
 
@@ -1294,6 +1306,7 @@ body.loaded {
   justify-content: center;
   font-size: 1rem;
   flex-shrink: 0;
+  color: #fff;
 }
 
 .profile-block-title {
@@ -1317,11 +1330,11 @@ body.loaded {
 
 .skill-group-label {
   font-family: 'Inter', sans-serif;
-  font-size: 0.7rem;
+  font-size: var(--fs-meta);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
-  color: #9ca3af;
+  color: #6b7280;
   margin: 0 0 10px;
 }
 
@@ -1344,7 +1357,7 @@ body.loaded {
 }
 
 .skill-lvl {
-  font-size: 0.68rem;
+  font-size: var(--fs-badge);
   font-weight: 400;
   opacity: 0.75;
 }
@@ -1403,7 +1416,7 @@ body.loaded {
 
 .cert-issuer-badge {
   font-family: 'Inter', sans-serif;
-  font-size: 0.68rem;
+  font-size: var(--fs-badge);
   font-weight: 700;
   padding: 2px 8px;
   border-radius: 100px;
@@ -1411,9 +1424,9 @@ body.loaded {
 
 .cert-date-chip {
   font-family: 'Inter', sans-serif;
-  font-size: 0.68rem;
+  font-size: var(--fs-meta);
   font-weight: 500;
-  color: #9ca3af;
+  color: #6b7280;
   white-space: nowrap;
 }
 
@@ -1486,9 +1499,15 @@ body.loaded {
   text-align: center;
 }
 
+.award-rank svg { color: #4f46e5; }
+.award-rank--gold svg   { color: #ca8a04; }
+.award-rank--silver svg { color: #64748b; }
+.award-rank--bronze svg { color: #b45309; }
+.award-rank--awardee svg { color: #d97706; }
+
 .award-rank span {
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 0.65rem;
+  font-size: var(--fs-badge);
   font-weight: 700;
   color: #374151;
   text-transform: uppercase;
@@ -1515,7 +1534,7 @@ body.loaded {
 .award-org {
   font-family: 'Inter', sans-serif;
   font-size: 0.73rem;
-  color: #9ca3af;
+  color: #6b7280;
   margin: 0;
 }
 
@@ -1529,7 +1548,7 @@ body.loaded {
 
 .award-scope {
   font-family: 'Inter', sans-serif;
-  font-size: 0.62rem;
+  font-size: var(--fs-badge);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -1551,8 +1570,8 @@ body.loaded {
 
 .award-when {
   font-family: 'Inter', sans-serif;
-  font-size: 0.68rem;
-  color: #9ca3af;
+  font-size: var(--fs-meta);
+  color: #6b7280;
 }
 
 /* Honors & Awards Mobile Responsiveness */
@@ -1700,16 +1719,19 @@ body.loaded {
 }
 
 .exp-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-family: 'Inter', sans-serif;
   font-size: 0.78rem;
-  color: #9ca3af;
+  color: #6b7280;
   font-weight: 400;
 }
 
 /* Role type tags */
 .exp-tag {
   font-family: 'Inter', sans-serif;
-  font-size: 0.72rem;
+  font-size: var(--fs-meta);
   font-weight: 600;
   padding: 3px 10px;
   border-radius: 100px;
@@ -1806,7 +1828,7 @@ body.loaded {
   top: 12px;
   left: 12px;
   font-family: 'Inter', sans-serif;
-  font-size: 0.68rem;
+  font-size: var(--fs-badge);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
@@ -1817,12 +1839,12 @@ body.loaded {
 }
 
 .proj-badge--purple { background: rgba(124,58,237,0.85); }
-.proj-badge--green  { background: rgba(16,185,129,0.85); }
-.proj-badge--orange { background: rgba(234,88,12,0.85); }
+.proj-badge--green  { background: rgba(4,120,87,0.92); }
+.proj-badge--orange { background: rgba(194,65,12,0.92); }
 .proj-badge--indigo { background: rgba(79,70,229,0.85); }
-.proj-badge--pink   { background: rgba(219,39,119,0.85); }
-.proj-badge--teal   { background: rgba(13,148,136,0.85); }
-.proj-badge--lime   { background: rgba(101,163,13,0.85); }
+.proj-badge--pink   { background: rgba(190,24,93,0.92); }
+.proj-badge--teal   { background: rgba(15,118,110,0.92); }
+.proj-badge--lime   { background: rgba(77,124,15,0.92); }
 
 /* Body */
 .proj-body {
@@ -1864,7 +1886,7 @@ body.loaded {
 
 .proj-tag {
   font-family: 'Inter', sans-serif;
-  font-size: 0.7rem;
+  font-size: var(--fs-badge);
   font-weight: 500;
   color: #6b7280;
   background: rgba(0,0,0,0.05);
@@ -1906,21 +1928,21 @@ body.loaded {
 }
 
 .proj-link-btn--drive {
-  color: #059669;
+  color: #047857;
   background: rgba(5,150,105,0.08);
   border-color: rgba(5,150,105,0.18);
 }
 
 .proj-link-btn--drive:hover {
   background: rgba(5,150,105,0.14);
-  color: #047857;
+  color: #065f46;
 }
 
 .proj-details-btn {
   font-family: 'Inter', sans-serif;
   font-size: 0.78rem;
   font-weight: 500;
-  color: #9ca3af;
+  color: #6b7280;
   background: none;
   border: 1px solid rgba(0,0,0,0.08);
   border-radius: 8px;
@@ -2340,19 +2362,16 @@ body.loaded {
     font-size: 0.8125rem !important;
   }
   
-  .text-sm {
-    font-size: 0.75rem !important;
-  }
-  
-  .text-xs {
-    font-size: 0.6875rem !important;
-  }
+  /* text-sm / text-xs keep their Tailwind sizes on phones (14px / 12px) for readability */
   
   
   /* Hero section mobile adjustments */
+  /* Left-aligned so the long intro paragraph is easy to read on phones;
+     the container already provides the side padding */
   .home-text {
-    text-align: center !important;
-    padding: 0 1rem !important;
+    text-align: left !important;
+    padding: 0 !important;
+    width: 100%;
   }
   
   .home-image {
@@ -2580,7 +2599,7 @@ body.loaded {
   bottom: 30px;
   left: 30px;
   font-size: 0.8rem;
-  color: #9ca3af;
+  color: #6b7280;
   opacity: 0;
   transform: translateY(20px);
   transition: all 0.5s ease;
@@ -2792,7 +2811,7 @@ body.loaded {
   }
   
   .tech-stack span {
-    font-size: 0.7rem !important;
+    font-size: var(--fs-badge) !important;
     padding: 0.25rem 0.5rem !important;
   }
   
@@ -2845,7 +2864,7 @@ body.loaded {
   }
   
   .tech-stack span {
-    font-size: 0.65rem !important;
+    font-size: var(--fs-badge) !important;
     padding: 0.2rem 0.4rem !important;
   }
   
@@ -2947,4 +2966,48 @@ body.loaded {
   .glass-section {
     overflow-x: hidden !important;
   }
+}
+
+/* ---- Polish: touch targets (min 44px tall) ---- */
+.proj-link-btn,
+.proj-details-btn {
+  min-height: 44px;
+}
+
+.cert-link-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 0;
+}
+
+/* ---- Polish: respect "reduce motion" ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  body,
+  .section,
+  .project-card,
+  .skill-card,
+  .animate-fade-in,
+  .animate-slide-up {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  .scroll-dot,
+  .cursor { animation: none !important; }
+}
+
+/* ---- Polish: dock shows the section you're in ---- */
+#floating-dock a.active {
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.1);
+}
+
+/* ---- Polish: Education header on phones — date chip drops under the title
+   instead of squeezing it to one word per line ---- */
+@media (max-width: 640px) {
+  .exp-title-group { flex: 1 1 calc(100% - 56px); } /* 56px = avatar 42px + gap 14px */
+  .exp-date-badge { margin-left: 56px; }
 }
