@@ -236,7 +236,7 @@ function init3DCardEffects() {
 // Highlight active navigation link on scroll
 function initActiveNavHighlight() {
   const sections = document.querySelectorAll("section[id]");
-  const navLinks = document.querySelectorAll(".nav-links a");
+  const navLinks = document.querySelectorAll('.nav-links a, #floating-dock a[href^="#"]');
   
   function updateActiveNav() {
     // Don't update if modal is open
@@ -254,14 +254,18 @@ function initActiveNavHighlight() {
     });
     
     navLinks.forEach(link => {
-      link.classList.remove("active");
-      if (link.getAttribute("href") === `#${current}`) {
-        link.classList.add("active");
+      const isCurrent = link.getAttribute("href") === `#${current}`;
+      link.classList.toggle("active", isCurrent);
+      if (isCurrent) {
+        link.setAttribute("aria-current", "location");
+      } else {
+        link.removeAttribute("aria-current");
       }
     });
   }
   
-  window.addEventListener("scroll", updateActiveNav);
+  window.addEventListener("scroll", updateActiveNav, { passive: true });
+  updateActiveNav();
   
   // Also update when modal is closed
   document.addEventListener('click', (e) => {
@@ -548,8 +552,11 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Enhanced Project Modal Functions with Mobile Support
+let projectModalOpener = null;
+
 function openProjectModal(title, description, techStack, link, image) {
   const modal = document.getElementById('projectModal');
+  projectModalOpener = document.activeElement;
   const modalTitle = document.getElementById('modalTitle');
   const modalDesc = document.getElementById('modalDesc');
   const modalImage = document.getElementById('modalImage');
@@ -561,6 +568,14 @@ function openProjectModal(title, description, techStack, link, image) {
   modalImage.src = image;
   modalImage.alt = title;
   modalLink.href = link;
+  // Name the destination the button actually opens
+  let linkLabel = 'View Project';
+  try {
+    const host = new URL(link, window.location.href).hostname;
+    if (host.endsWith('figma.com')) linkLabel = 'View Project on Figma';
+    else if (host === 'drive.google.com') linkLabel = 'View Project on Google Drive';
+  } catch (e) { /* keep the generic label */ }
+  document.getElementById('modalLinkText').textContent = linkLabel;
   
   // Clear and populate tech stack
   modalTechStack.innerHTML = '';
@@ -599,6 +614,12 @@ function openProjectModal(title, description, techStack, link, image) {
   
   // Add mobile-specific touch handling
   initModalTouchHandling();
+
+  // Move keyboard focus into the dialog once it is visible (visibility animates in)
+  const closeBtn = modal.querySelector('.close-btn');
+  const focusClose = () => { if (modal.classList.contains('show')) closeBtn.focus({ preventScroll: true }); };
+  setTimeout(focusClose, 50);
+  setTimeout(() => { if (!modal.contains(document.activeElement)) focusClose(); }, 320);
 }
 
 function closeProjectModal() {
@@ -613,6 +634,12 @@ function closeProjectModal() {
   setTimeout(() => {
     modal.classList.add('hidden');
   }, 300);
+
+  // Return keyboard focus to the button that opened the dialog
+  if (projectModalOpener && typeof projectModalOpener.focus === 'function') {
+    projectModalOpener.focus({ preventScroll: true });
+  }
+  projectModalOpener = null;
   
   // Restore body scroll properly for all devices
   document.body.style.position = '';
@@ -694,10 +721,29 @@ function initModalTouchHandling() {
   }, { passive: true });
 }
 
-// Close modal on Escape key
+// Close modal on Escape; keep Tab inside the modal while it is open
 document.addEventListener('keydown', (e) => {
+  const modal = document.getElementById('projectModal');
+  if (!modal || !modal.classList.contains('show')) return;
+
   if (e.key === 'Escape') {
     closeProjectModal();
+    return;
+  }
+
+  if (e.key === 'Tab') {
+    const focusable = [...modal.querySelectorAll('a[href], button:not([disabled])')]
+      .filter(el => el.offsetParent !== null);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && (document.activeElement === first || !modal.contains(document.activeElement))) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && (document.activeElement === last || !modal.contains(document.activeElement))) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 });
 
@@ -719,10 +765,12 @@ document.addEventListener('mousedown', (e) => {
   }
 });
 
-// Add loading animation
-window.addEventListener('load', () => {
+// Fade the page in as soon as the HTML is ready, not after every image has loaded
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => document.body.classList.add('loaded'));
+} else {
   document.body.classList.add('loaded');
-});
+}
 
 // Glass Morphism Mobile menu functionality
 function initMobileMenu() {

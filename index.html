@@ -5,15 +5,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rahmat Hanif Portfolio</title>
-  
-  <meta name="description" content="Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation in IT controls and audit readiness." />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <meta name="theme-color" content="#4f46e5" />
+
+  <meta name="description"
+    content="Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation in IT controls and audit readiness." />
   <meta name="keywords" content="Rahmat Hanif, Portfolio, SAP ABAP, Business Analyst, IT Controls, UI/UX, Indonesia" />
   <meta name="author" content="Rahmat Hanif Mahasetyaputra" />
 
   <!-- Open Graph for rich previews -->
   <meta property="og:title" content="Rahmat Hanif - Portfolio" />
-  <meta property="og:description" content="Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation in IT controls and audit readiness." />
-  <meta property="og:image" content="assets/rahmat-hanif.jpg" />
+  <meta property="og:description"
+    content="Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation in IT controls and audit readiness." />
+  <meta property="og:image" content="assets/rahmat-hanif-web.jpg" />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,60 +104,138 @@
 <body>
   <!-- 🌐 Navbar -->
   <!-- 🌐 Floating Dock Header -->
-  <nav id="floating-dock" class="fixed bottom-6 lg:bottom-10 left-1/2 -translate-x-1/2 z-[100] transition-transform duration-300">
-    <div class="relative w-max h-[58px] p-2 flex gap-2 rounded-2xl bg-white/80 backdrop-filter backdrop-blur-lg border border-purple-100 shadow-[0_8px_30px_rgba(124,58,237,0.15)] items-center pointer-events-auto">
-      
+  <nav id="floating-dock"
+    class="fixed bottom-6 lg:bottom-10 left-1/2 -translate-x-1/2 z-[100] transition-transform duration-300">
+    <div
+      class="relative w-max h-[60px] p-2 flex gap-2 rounded-2xl bg-white/80 backdrop-filter backdrop-blur-lg border border-purple-100 shadow-[0_8px_30px_rgba(124,58,237,0.15)] items-center pointer-events-auto">
+
       <!-- Left: Menu Bars -->
-      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 40px;">
-        <a href="#home" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-pink-500 hover:bg-pink-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" title="Home">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 44px;">
+        <a href="#home"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-pink-500 hover:bg-pink-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          title="Home" aria-label="Home">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-house">
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z">
+            </path>
+          </svg>
         </a>
       </div>
-      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 40px;">
-        <a href="#education" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-blue-500 hover:bg-blue-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" title="Education">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg>
+      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 44px;">
+        <a href="#education"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-blue-500 hover:bg-blue-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          title="Education" aria-label="Education">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-graduation-cap">
+            <path
+              d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z">
+            </path>
+            <path d="M22 10v6"></path>
+            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+          </svg>
         </a>
       </div>
-      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 40px;">
-        <a href="#experience" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-purple-500 hover:bg-purple-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" title="Experience">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg>
+      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 44px;">
+        <a href="#experience"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-purple-500 hover:bg-purple-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          title="Experience" aria-label="Experience">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-book">
+            <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path>
+          </svg>
         </a>
       </div>
-      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 40px;">
-        <a href="#portfolio" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-emerald-500 hover:bg-emerald-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" title="Portfolio">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full" style="width: 44px;">
+        <a href="#portfolio"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-emerald-500 hover:bg-emerald-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          title="Portfolio" aria-label="Portfolio">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-briefcase">
+            <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
         </a>
       </div>
 
+      <!-- Mobile only: Contact (the socials on the right are hidden below md) -->
+      <div class="flex aspect-square cursor-pointer items-center justify-center rounded-full md:hidden" style="width: 44px;">
+        <a href="#contact"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-orange-500 hover:bg-orange-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          title="Contact" aria-label="Contact">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-mail" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </a>
+      </div>
       <!-- SEPARATOR -->
-      <div data-orientation="vertical" role="none" class="shrink-0 bg-gray-200 w-[1px] h-full hidden md:flex mx-1"></div>
+      <div data-orientation="vertical" role="none" class="shrink-0 bg-gray-200 w-[1px] h-full hidden md:flex mx-1">
+      </div>
 
       <!-- Right: Socials (Email, LinkedIn, Resume) -->
-      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex" style="width: 40px;">
-        <a href="mailto:rahmathanif.work@gmail.com" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-orange-500 hover:bg-orange-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" target="_blank" rel="noopener noreferrer" title="Email">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex"
+        style="width: 44px;">
+        <a href="mailto:rahmathanif.work@gmail.com"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-orange-500 hover:bg-orange-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          target="_blank" rel="noopener noreferrer" title="Email" aria-label="Email">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-mail">
+            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
         </a>
       </div>
-      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex" style="width: 40px;">
-        <a href="https://linkedin.com/in/rahmathanifmahasetyaputra" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-cyan-500 hover:bg-cyan-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" target="_blank" rel="noopener noreferrer" title="LinkedIn">
-          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex"
+        style="width: 44px;">
+        <a href="https://linkedin.com/in/rahmathanifmahasetyaputra"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-cyan-500 hover:bg-cyan-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+            <path fill="currentColor"
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
+            </path>
+          </svg>
         </a>
       </div>
-      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex" style="width: 40px;">
-        <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing" class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-rose-500 hover:bg-rose-100 hover:scale-110 hover:-translate-y-1 size-10 rounded-full" target="_blank" rel="noopener noreferrer" title="Resume">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+      <div class="aspect-square cursor-pointer items-center justify-center rounded-full hidden md:flex"
+        style="width: 44px;">
+        <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing"
+          class="inline-flex items-center justify-center whitespace-nowrap transition-all duration-300 text-gray-500 hover:text-rose-500 hover:bg-rose-100 hover:scale-110 hover:-translate-y-1 size-11 rounded-full"
+          target="_blank" rel="noopener noreferrer" title="Resume" aria-label="Resume">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-file-text">
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+            <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+            <path d="M10 9H8"></path>
+            <path d="M16 13H8"></path>
+            <path d="M16 17H8"></path>
+          </svg>
         </a>
       </div>
 
       <!-- Animated Beam -->
-      <div style="--size:100;--duration:10;--anchor:90;--border-width:1.5;--color-from:#c084fc;--color-to:#3556c6;--delay:-10s" class="pointer-events-none absolute inset-0 rounded-[inherit] [border:calc(var(--border-width)*1px)_solid_transparent] ![mask-clip:padding-box,border-box] ![mask-composite:intersect] [mask:linear-gradient(transparent,transparent),linear-gradient(white,white)] after:absolute after:aspect-square after:w-[calc(var(--size)*1px)] after:animate-border-beam after:[animation-delay:var(--delay)] after:[background:linear-gradient(to_left,var(--color-from),var(--color-to),transparent)] after:[offset-anchor:calc(var(--anchor)*1%)_50%] after:[offset-path:rect(0_auto_auto_0_round_calc(var(--size)*1px))]"></div>
+      <div
+        style="--size:100;--duration:10;--anchor:90;--border-width:1.5;--color-from:#c084fc;--color-to:#3556c6;--delay:-10s"
+        class="pointer-events-none absolute inset-0 rounded-[inherit] [border:calc(var(--border-width)*1px)_solid_transparent] ![mask-clip:padding-box,border-box] ![mask-composite:intersect] [mask:linear-gradient(transparent,transparent),linear-gradient(white,white)] after:absolute after:aspect-square after:w-[calc(var(--size)*1px)] after:animate-border-beam after:[animation-delay:var(--delay)] after:[background:linear-gradient(to_left,var(--color-from),var(--color-to),transparent)] after:[offset-anchor:calc(var(--anchor)*1%)_50%] after:[offset-path:rect(0_auto_auto_0_round_calc(var(--size)*1px))]">
+      </div>
     </div>
   </nav>
 
   <!-- 🏠 Home Section -->
   <section id="home" class="section home min-h-screen flex items-center justify-center relative overflow-hidden">
 
-    <div class="home-container relative z-10 max-w-6xl mx-auto px-8 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
+    <div
+      class="home-container relative z-10 w-full max-w-6xl mx-auto px-6 sm:px-8 flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
 
       <!-- Left: Intro text -->
       <div class="home-text flex-1 text-left space-y-7">
@@ -163,9 +249,12 @@
         </div>
 
         <!-- Name -->
-        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold font-space text-gray-900 leading-[1.08] animate-slide-up break-words sm:break-normal" style="animation-delay: 0.15s">
-          Rahmat Hanif<br/>
-          <span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-indigo-500 to-blue-500">Mahasetyaputra</span>
+        <h1
+          class="text-4xl sm:text-5xl lg:text-6xl font-bold font-space text-gray-900 leading-[1.08] animate-slide-up break-words sm:break-normal"
+          style="animation-delay: 0.15s">
+          Rahmat Hanif<br />
+          <span
+            class="text-transparent bg-clip-text bg-gradient-to-r from-violet-600 via-indigo-500 to-blue-500">Mahasetyaputra</span>
         </h1>
 
         <!-- Role + typing -->
@@ -177,8 +266,12 @@
         </div>
 
         <!-- Description -->
-        <p class="text-base lg:text-lg font-inter text-gray-600 leading-relaxed max-w-xl animate-slide-up" style="animation-delay: 0.35s">
-          Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation in IT controls and audit readiness. Proven ability to bridge the gap between technical teams and business stakeholders to deliver scalable solutions. Experienced in developing SAP enhancements, executing full testing cycles (SIT/UAT), and evaluating internal controls to drive secure, risk-aware digital transformation.
+        <p class="text-base lg:text-lg font-inter text-gray-600 leading-relaxed max-w-xl animate-slide-up"
+          style="animation-delay: 0.35s">
+          Information Systems professional combining hands-on expertise in SAP implementation with a strong foundation
+          in IT controls and audit readiness. Proven ability to bridge the gap between technical teams and business
+          stakeholders to deliver scalable solutions. Experienced in developing SAP enhancements, executing full testing
+          cycles (SIT/UAT), and evaluating internal controls to drive secure, risk-aware digital transformation.
         </p>
 
         <!-- Quick stats -->
@@ -207,14 +300,16 @@
 
         <!-- Social Links -->
         <div class="flex gap-3 animate-slide-up" style="animation-delay: 0.65s">
-          <a href="https://linkedin.com/in/rahmathanifmahasetyaputra" target="_blank" rel="noopener noreferrer" class="home-social-btn" aria-label="LinkedIn">
-            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn" class="w-5 h-5 filter brightness-0 opacity-70" />
+          <a href="https://linkedin.com/in/rahmathanifmahasetyaputra" target="_blank" rel="noopener noreferrer"
+            class="home-social-btn" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"  aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
           </a>
           <a href="mailto:rahmathanif.work@gmail.com" class="home-social-btn" aria-label="Email">
-            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/gmail.svg" alt="Email" class="w-5 h-5 filter brightness-0 opacity-70" />
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
           </a>
-          <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="home-social-btn" aria-label="Resume">
-            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/readthedocs.svg" alt="Resume" class="w-5 h-5 filter brightness-0 opacity-70" />
+          <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing" target="_blank"
+            rel="noopener noreferrer" class="home-social-btn" aria-label="Resume">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
           </a>
         </div>
       </div>
@@ -226,11 +321,11 @@
           <div class="home-photo-ring"></div>
           <!-- Photo -->
           <div class="home-photo-frame">
-            <img src="assets/rahmat-hanif.jpg" alt="Rahmat Hanif" class="home-photo-img" />
+            <img src="assets/rahmat-hanif-web.jpg" alt="Rahmat Hanif" class="home-photo-img" width="900" height="1050" fetchpriority="high" />
           </div>
           <!-- Elegant info chip bottom -->
           <div class="home-photo-chip">
-            <span class="chip-icon">🏆</span>
+            <span class="chip-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg></span>
             <span>SAP Certified</span>
           </div>
         </div>
@@ -249,9 +344,6 @@
   <section id="education" class="section py-8">
     <div class="content glass-section max-w-4xl mx-auto px-6 py-8">
       <div class="flex flex-col items-center text-center mb-12 sm:mb-16">
-        <div class="px-4 py-1.5 rounded-full mb-5" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.2); backdrop-filter: blur(12px);">
-          <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-indigo-600">Education</span>
-        </div>
         <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 text-gray-900">Education</h2>
         <p class="text-base sm:text-lg max-w-2xl text-gray-500">Academic background and certifications.</p>
       </div>
@@ -263,7 +355,8 @@
           <div class="exp-dot"></div>
           <div class="exp-body">
             <div class="exp-header">
-              <div class="exp-avatar" style="background:linear-gradient(135deg,#2563eb,#0ea5e9);font-size:0.75rem">BU</div>
+              <div class="exp-avatar" style="background:linear-gradient(135deg,#2563eb,#0ea5e9);font-size:0.75rem">BU
+              </div>
               <div class="exp-title-group">
                 <h3 class="exp-role">Bachelor's Degree, Information Systems</h3>
                 <span class="exp-company">Binus University</span>
@@ -271,13 +364,17 @@
               <span class="exp-date-badge">Sep 2022 – Mar 2026</span>
             </div>
             <div class="exp-meta-row">
-              <span class="exp-location">📍 Jakarta, Indonesia</span>
+              <span class="exp-location"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Jakarta, Indonesia</span>
               <span class="exp-tag exp-tag--blue">Undergraduate</span>
-              <span class="exp-tag exp-tag--purple" style="background:rgba(79,70,229,0.08);color:#4338ca;border-color:rgba(79,70,229,0.15)">GPA 3.69 / 4.00</span>
+              <span class="exp-tag exp-tag--purple"
+                style="background:rgba(79,70,229,0.08);color:#4338ca;border-color:rgba(79,70,229,0.15)">GPA 3.69 /
+                4.00</span>
             </div>
             <ul class="exp-bullets">
-              <li>Thesis: Analyzing the Effect of Gamification and User Experience (UX) on Ease of Use and Loyalty of Gen Z Consumers on E-Commerce Platforms</li>
-              <li>Relevant Coursework: ERP (SAP), UI UX Design, Business Analyst, System Analyst, Quality Assurance.</li>
+              <li>Thesis: Analyzing the Effect of Gamification and User Experience (UX) on Ease of Use and Loyalty of
+                Gen Z Consumers on E-Commerce Platforms</li>
+              <li>Relevant Coursework: ERP (SAP), UI UX Design, Business Analyst, System Analyst, Quality Assurance.
+              </li>
             </ul>
           </div>
         </div>
@@ -289,46 +386,64 @@
   </section>
 
   <!-- 💼 Experience Section -->
-  <section id="experience" class="section py-8 relative overflow-hidden" style="--au-primary: #4f46e5; --au-secondary: #7c3aed; --au-text: #111827;">
+  <section id="experience" class="section py-8 relative overflow-hidden"
+    style="--au-primary: #4f46e5; --au-secondary: #7c3aed; --au-text: #111827;">
     <div class="content glass-section max-w-5xl mx-auto px-6 py-10 lg:py-14">
       <div class="flex flex-col items-center text-center mb-14 sm:mb-20 au-reveal is-visible">
-        <div class="px-4 py-1.5 rounded-full mb-5" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.2); backdrop-filter: blur(12px);">
-          <span class="text-[10px] font-bold uppercase tracking-[0.3em]" style="color: var(--au-primary);">Experience</span>
-        </div>
-        <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4" style="color: var(--au-text);"><span>Experience</span></h2>
-        <p class="text-base sm:text-lg max-w-2xl text-gray-500"><span>A timeline of professional roles and contributions.</span></p>
+        <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4" style="color: var(--au-text);">
+          <span>Experience</span></h2>
+        <p class="text-base sm:text-lg max-w-2xl text-gray-500"><span>A timeline of professional roles and
+            contributions.</span></p>
       </div>
 
-      <div class="relative">
-        <div class="absolute left-3 sm:left-1/2 top-0 bottom-0 w-px sm:-translate-x-1/2" style="background: linear-gradient(to bottom, transparent, var(--au-primary), var(--au-secondary), transparent); opacity: 0.4;"></div>
-        
-        <div class="space-y-10 sm:space-y-16">
-          
+      <div class="relative max-w-3xl mx-auto">
+        <div class="absolute left-3 top-0 bottom-0 w-px"
+          style="background: linear-gradient(to bottom, transparent, var(--au-primary), var(--au-secondary), transparent); opacity: 0.4;">
+        </div>
+
+        <div class="space-y-8 sm:space-y-10">
+
           <!-- Item 1: Deloitte Indonesia -->
-          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible" style="animation-delay: 0ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:mr-auto sm:pr-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 0ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Graduate Intern - IT Controls, AI, Data &amp; Data Analytics</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Graduate Intern - IT
+                      Controls, AI, Data &amp; Data Analytics</h3>
                   </div>
                 </div>
-                <div class="flex flex-wrap items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">Deloitte Indonesia</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Sep 2026 – Present</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium text-gray-500">📍 Central Jakarta, Indonesia</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">Deloitte Indonesia</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Sep 2026 – Dec 2026</span>
+                    <span class="inline-flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin flex-shrink-0" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>Central Jakarta, Indonesia</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
-                    <li>Supported ICoFR engagements across 5 clients in the banking, energy, and financial services sectors, contributing to risk assessment and internal control evaluation.</li>
-                    <li>Prepared audit working papers and control assessment documentation, including Control Self-Assessment Working Papers, Evaluation Working Papers, Test of Design, and Test of Operating Effectiveness documentation.</li>
-                    <li>Participated in client meetings and collaborated with engagement team members to discuss control requirements, clarify business processes, coordinate information gathering, and support the assessment of control design and operating effectiveness.</li>
+                    <li>Supported IT Audit, ICoFR, and IT General Controls (ITGC) engagements across up to 7 clients in
+                      the banking, financial services, and energy sectors, while also conducting end-to-end client walkthroughs,
+                      drafting Minutes of Meeting (MoM), assessing IT risks, and tracking control remediation with
+                      technical and business stakeholders.</li>
+                    <li>Prepared and maintained structured Audit Working Papers, including Control Self-Assessment (CSA),
+                      Evaluation WP, Test of Design, and Test of Operating Effectiveness, while coordinating client
+                      evidence requests (PBC) and validating control compliance against governance standards.</li>
+                    <li>Executed audit data analytics and Journal Entry Testing (JET) on large financial and system
+                      datasets using Python, SQL, and Power BI to cleanse data, detect anomalies, and validate internal
+                      control integrity.</li>
                   </ul>
                 </div>
               </div>
@@ -336,29 +451,47 @@
           </div>
 
           <!-- Item 2: Abeam Consulting -->
-          <div class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible" style="animation-delay: 80ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:ml-auto sm:pl-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 80ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">SAP ABAP Consultant Intern</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">SAP ABAP Consultant
+                      Intern</h3>
                   </div>
                 </div>
-                <div class="flex items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">Abeam Consulting Indonesia</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Mar 2026 – Aug 2026</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">Abeam Consulting Indonesia</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Mar 2026 – Aug 2026</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
-                    <li>Assisted in SAP implementation and enhancement projects by supporting requirement discussions, coordinating between functional and technical teams, and ensuring alignment between business needs and SAP ABAP development.</li>
-                    <li>Delivered structured documentation (MoM, decks, project materials) and knowledge documentation to support client engagements and improve internal project visibility.</li>
-                    <li>Participated in client meetings to capture key requirements, summarize action points, and ensure accurate follow-up across stakeholders to support smooth project execution.</li>
-                    <li>Developed and enhanced 2 SAP ABAP programs for internal projects and conducted unit and functional testing, performed debugging, validated program quality, and documented test results to ensure successful solution delivery.</li>
+                    <li>Assisted in SAP implementation and enhancement projects by supporting requirement discussions,
+                      coordinating between functional and technical teams, and ensuring alignment between business needs
+                      and SAP ABAP development.</li>
+                    <li>Delivered structured documentation (MoM, decks, project materials) and knowledge documentation
+                      to support client engagements and improve internal project visibility.</li>
+                    <li>Participated in client meetings to capture key requirements, summarize action points, and ensure
+                      accurate follow-up across stakeholders to support smooth project execution.</li>
+                    <li>Developed and enhanced 2 SAP ABAP programs for internal projects and conducted unit and
+                      functional testing, performed debugging, validated program quality, and documented test results to
+                      ensure successful solution delivery.</li>
                   </ul>
                 </div>
               </div>
@@ -366,27 +499,40 @@
           </div>
 
           <!-- Item 3: PT Phincon -->
-          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible" style="animation-delay: 160ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:mr-auto sm:pr-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 160ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Business Analyst Intern</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Business Analyst Intern
+                    </h3>
                   </div>
                 </div>
-                <div class="flex items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">PT. Phincon</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Feb 2025 – Feb 2026</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">PT. Phincon</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Feb 2025 – Feb 2026</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
-                    <li>Led end-to-end System Integration Testing (SIT) and User Acceptance Testing (UAT) for 3 clients, designing test cases and executing 3,000+ scenarios.</li>
-                    <li>Collaborated cross-functionally with QA, developers, and PMs to analyze and resolve system defects.</li>
+                    <li>Led end-to-end System Integration Testing (SIT) and User Acceptance Testing (UAT) for 3 clients,
+                      designing test cases and executing 3,000+ scenarios.</li>
+                    <li>Collaborated cross-functionally with QA, developers, and PMs to analyze and resolve system
+                      defects.</li>
                     <li>Compiled structured testing documentation improving audits and decision-making.</li>
                   </ul>
                 </div>
@@ -395,26 +541,39 @@
           </div>
 
           <!-- Item 4: CIN -->
-          <div class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible" style="animation-delay: 240ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:ml-auto sm:pl-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 240ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">UI/UX Designer Intern</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">UI/UX Designer Intern
+                    </h3>
                   </div>
                 </div>
-                <div class="flex items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">PT. Cipta Integrasi Nusantara</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Jul 2024 – Oct 2024</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">PT. Cipta Integrasi Nusantara</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Jul 2024 – Oct 2024</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
-                    <li>Conducted user research, competitor analysis, and market trend studies to define user needs.</li>
+                    <li>Conducted user research, competitor analysis, and market trend studies to define user needs.
+                    </li>
                     <li>Designed functional layouts and intuitive UI concepts aligned with research findings.</li>
                     <li>Collaborated with cross-functional teams to implement user-centered features.</li>
                   </ul>
@@ -424,22 +583,33 @@
           </div>
 
           <!-- Item 5: Lab Assistant -->
-          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible" style="animation-delay: 320ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:mr-auto sm:pr-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div class="relative au-reveal flex flex-col sm:flex-row items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 320ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">IS Laboratory Assistant</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">IS Laboratory Assistant
+                    </h3>
                   </div>
                 </div>
-                <div class="flex items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">BINUS University</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Nov 2023 – Jan 2025</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">BINUS University</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Nov 2023 – Jan 2025</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
@@ -453,22 +623,34 @@
           </div>
 
           <!-- Item 6: Case Study Club -->
-          <div class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible" style="animation-delay: 400ms;">
-            <div class="absolute left-3 sm:left-1/2 top-7 w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full sm:-translate-x-1/2 z-10" style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
-            <div class="w-full min-w-0 sm:w-[calc(50%-2rem)] pl-9 sm:pl-0 sm:ml-0 sm:ml-auto sm:pl-8">
-              <div class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <div
+            class="relative au-reveal flex flex-col sm:flex-row sm:flex-row-reverse items-start gap-6 min-w-0 is-visible"
+            style="animation-delay: 400ms;">
+            <div
+              class="absolute left-3 top-7 w-3 h-3 rounded-full -translate-x-1/2 z-10"
+              style="background: var(--au-primary); box-shadow: 0 0 0 4px #f8f7ff, 0 0 16px var(--au-primary);"></div>
+            <div class="w-full min-w-0 pl-9 sm:pl-12">
+              <div
+                class="group relative p-5 sm:p-7 min-w-0 bg-white/80 border border-gray-200 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
                 <div class="flex items-start justify-between gap-3 mb-4">
                   <div class="flex items-center gap-3 min-w-0">
-                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path><rect width="20" height="14" x="2" y="6" rx="2"></rect></svg>
+                    <div class="w-10 h-10 rounded-xl flex items-center justify-center flex-shrink-0"
+                      style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.15); color: var(--au-primary);">
+                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                      </svg>
                     </div>
-                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Case Study Club Member</h3>
+                    <h3 class="text-lg font-bold leading-tight" style="color: var(--au-text);">Case Study Club Member
+                    </h3>
                   </div>
                 </div>
-                <div class="flex items-center gap-2 mb-3 text-sm">
-                  <span class="font-semibold inline-flex items-center gap-1.5" style="color: var(--au-primary);">BINUS University</span>
-                  <span style="color: rgba(17, 24, 39, 0.3);">·</span>
-                  <span class="text-xs font-medium" style="color: rgba(17, 24, 39, 0.5);">Nov 2023 – Jan 2025</span>
+                <div class="mb-3 text-sm">
+                  <p class="font-semibold" style="color: var(--au-primary);">BINUS University</p>
+                  <p class="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium" style="color: rgba(17, 24, 39, 0.65);">
+                    <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flex-shrink-0" aria-hidden="true"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>Nov 2023 – Jan 2025</span>
+                  </p>
                 </div>
                 <div class="text-sm leading-relaxed break-words text-gray-600" style="overflow-wrap: anywhere;">
                   <ul class="list-disc pl-4 space-y-1">
@@ -489,9 +671,6 @@
   <section id="portfolio" class="section py-10">
     <div class="content glass-section max-w-6xl mx-auto px-6 py-8">
       <div class="flex flex-col items-center text-center mb-12 sm:mb-16">
-        <div class="px-4 py-1.5 rounded-full mb-5" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.2); backdrop-filter: blur(12px);">
-          <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-indigo-600">Portfolio</span>
-        </div>
         <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 text-gray-900">My Projects</h2>
         <p class="text-base sm:text-lg max-w-2xl text-gray-500">A selection of my recent work.</p>
       </div>
@@ -501,22 +680,28 @@
         <!-- 1: Tomodime -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/tomodime.png" alt="Tomodime" class="proj-img" />
+            <img src="assets/tomodime.jpg" alt="Tomodime" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--purple">UI/UX Design</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">Tomodime</h3>
-            <p class="proj-desc">UI design for anime lovers — event discovery, fan forums, and an integrated cosplay store in one app.</p>
+            <p class="proj-desc">UI design for anime lovers — event discovery, fan forums, and an integrated cosplay
+              store in one app.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">UI Design</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/WNW4IORTs0BqE2Y3X2Pf9m/UX---Rahmat-Hanif-TM?node-id=0-1&t=kbvheRIkICJnd1sq-1" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/WNW4IORTs0BqE2Y3X2Pf9m/UX---Rahmat-Hanif-TM?node-id=0-1&t=kbvheRIkICJnd1sq-1"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('Tomodime','Tomodime is a UI design for anime lovers, featuring event discovery, fan forums, and an integrated cosplay store. Users can stay updated on conventions, share ideas, and shop for costumes—all in one app.',['Figma','UI/UX Design'],'https://www.figma.com/design/WNW4IORTs0BqE2Y3X2Pf9m/UX---Rahmat-Hanif-TM?node-id=0-1&t=kbvheRIkICJnd1sq-1','assets/tomodime.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('Tomodime','Tomodime is a UI design for anime lovers, featuring event discovery, fan forums, and an integrated cosplay store. Users can stay updated on conventions, share ideas, and shop for costumes—all in one app.',['Figma','UI/UX Design'],'https://www.figma.com/design/WNW4IORTs0BqE2Y3X2Pf9m/UX---Rahmat-Hanif-TM?node-id=0-1&t=kbvheRIkICJnd1sq-1','assets/tomodime.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -524,22 +709,28 @@
         <!-- 2: Skintastic -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/skintastic.png" alt="Skintastic" class="proj-img" />
+            <img src="assets/skintastic.jpg" alt="Skintastic" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--green">Mobile App</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">Skintastic</h3>
-            <p class="proj-desc">Sustainable skincare app with smart search, community hub, refill tracking, and personalized skin analysis.</p>
+            <p class="proj-desc">Sustainable skincare app with smart search, community hub, refill tracking, and
+              personalized skin analysis.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">Sustainability</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/yGCzOiSA8cWi6oySeantgC/HI--FI-Project-UI-UX-LAB?node-id=0-1&t=bPKUH1YrQ4tjLjBK-1" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/yGCzOiSA8cWi6oySeantgC/HI--FI-Project-UI-UX-LAB?node-id=0-1&t=bPKUH1YrQ4tjLjBK-1"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('Skintastic','Skintastic is your all-in-one app for sustainable skincare, blending eco-conscious packaging with refillable solutions. Featuring smart search, Skinciety (community hub), refill tracking, routine history, and personalized skin analysis.',['Figma','UI/UX Design'],'https://www.figma.com/design/yGCzOiSA8cWi6oySeantgC/HI--FI-Project-UI-UX-LAB?node-id=0-1&t=bPKUH1YrQ4tjLjBK-1','assets/skintastic.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('Skintastic','Skintastic is your all-in-one app for sustainable skincare, blending eco-conscious packaging with refillable solutions. Featuring smart search, Skinciety (community hub), refill tracking, routine history, and personalized skin analysis.',['Figma','UI/UX Design'],'https://www.figma.com/design/yGCzOiSA8cWi6oySeantgC/HI--FI-Project-UI-UX-LAB?node-id=0-1&t=bPKUH1YrQ4tjLjBK-1','assets/skintastic.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -547,23 +738,29 @@
         <!-- 3: CLminton -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/clminton.png" alt="CLminton" class="proj-img" />
+            <img src="assets/clminton.jpg" alt="CLminton" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--orange">Web Dev</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">CLminton</h3>
-            <p class="proj-desc">Java + MySQL badminton store with inventory &amp; transaction management using OOP principles.</p>
+            <p class="proj-desc">Java + MySQL badminton store with inventory &amp; transaction management using OOP
+              principles.</p>
             <div class="proj-tags">
               <span class="proj-tag">Java</span>
               <span class="proj-tag">MySQL</span>
               <span class="proj-tag">OOP</span>
             </div>
             <div class="proj-footer">
-              <a href="https://drive.google.com/drive/folders/10kSg4Hgw8KrDYJ406MZMwxG6Po9twPB7" target="_blank" rel="noopener noreferrer" class="proj-link-btn proj-link-btn--drive">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7.71 3.5L1.15 15l3.59 6.04L10.3 9.54 7.71 3.5zm.01 0h8.57L22.85 15h-7.5l-7.63-11.5zm8.56 0l2.58 6.04L22.85 15l-3.59 6.04L14.67 9.5l1.61-6z"/></svg>
+              <a href="https://drive.google.com/drive/folders/10kSg4Hgw8KrDYJ406MZMwxG6Po9twPB7" target="_blank"
+                rel="noopener noreferrer" class="proj-link-btn proj-link-btn--drive">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M7.71 3.5L1.15 15l3.59 6.04L10.3 9.54 7.71 3.5zm.01 0h8.57L22.85 15h-7.5l-7.63-11.5zm8.56 0l2.58 6.04L22.85 15l-3.59 6.04L14.67 9.5l1.61-6z" />
+                </svg>
                 View on Drive
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('CLminton','CLminton is a badminton store offering quality rackets. Built with Java-based system with MySQL integration to manage inventory and transactions efficiently. Using OOP principles, the system models products, users, and sales as objects.',['Java','MySQL','OOP'],'https://drive.google.com/drive/folders/10kSg4Hgw8KrDYJ406MZMwxG6Po9twPB7','assets/clminton.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('CLminton','CLminton is a badminton store offering quality rackets. Built with Java-based system with MySQL integration to manage inventory and transactions efficiently. Using OOP principles, the system models products, users, and sales as objects.',['Java','MySQL','OOP'],'https://drive.google.com/drive/folders/10kSg4Hgw8KrDYJ406MZMwxG6Po9twPB7','assets/clminton.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -571,22 +768,28 @@
         <!-- 4: Stellarity -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/stellarity.png" alt="Stellarity" class="proj-img" />
+            <img src="assets/stellarity.jpg" alt="Stellarity" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--indigo">Web Platform</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">Stellarity</h3>
-            <p class="proj-desc">Platform connecting Indonesia's astronomy enthusiasts — observation sharing, learning, and community.</p>
+            <p class="proj-desc">Platform connecting Indonesia's astronomy enthusiasts — observation sharing, learning,
+              and community.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">Web Design</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/sbCUMEMKUkLyDIN3AmoD1O/Stellarity?node-id=0-1&t=6DCzV43XcQTgqedd-1" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/sbCUMEMKUkLyDIN3AmoD1O/Stellarity?node-id=0-1&t=6DCzV43XcQTgqedd-1"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('Stellarity','Stellarity connects astronomy enthusiasts across Indonesia through a dynamic platform that blends observation, learning, and community. With an intuitive interface and interactive features, Stellarity empowers users to explore the cosmos.',['Figma','UI/UX Design'],'https://www.figma.com/design/sbCUMEMKUkLyDIN3AmoD1O/Stellarity?node-id=0-1&t=6DCzV43XcQTgqedd-1','assets/stellarity.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('Stellarity','Stellarity connects astronomy enthusiasts across Indonesia through a dynamic platform that blends observation, learning, and community. With an intuitive interface and interactive features, Stellarity empowers users to explore the cosmos.',['Figma','UI/UX Design'],'https://www.figma.com/design/sbCUMEMKUkLyDIN3AmoD1O/Stellarity?node-id=0-1&t=6DCzV43XcQTgqedd-1','assets/stellarity.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -594,22 +797,28 @@
         <!-- 5: Skinout -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/skinout.png" alt="Skinout" class="proj-img" />
+            <img src="assets/skinout.jpg" alt="Skinout" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--pink">AI &amp; Beauty</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">Skinout</h3>
-            <p class="proj-desc">AI-powered skincare personalization with eco-friendly features — recycling pick-up, price negotiation, and tracking.</p>
+            <p class="proj-desc">AI-powered skincare personalization with eco-friendly features — recycling pick-up,
+              price negotiation, and tracking.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">AI Integration</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/GxdoT4XcA8dFnMBK4voYLq/SkinOut-2.0?node-id=0-1&t=fS0QTegDogT7mluL-1" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/GxdoT4XcA8dFnMBK4voYLq/SkinOut-2.0?node-id=0-1&t=fS0QTegDogT7mluL-1"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('Skinout','Skinout transforms the beauty industry by combining AI-powered skincare personalization with eco-friendly solutions. With features like recycling pick-up, price negotiation, and order tracking, it simplifies the shopping experience.',['Figma','UI/UX Design','AI Integration'],'https://www.figma.com/design/GxdoT4XcA8dFnMBK4voYLq/SkinOut-2.0?node-id=0-1&t=fS0QTegDogT7mluL-1','assets/skinout.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('Skinout','Skinout transforms the beauty industry by combining AI-powered skincare personalization with eco-friendly solutions. With features like recycling pick-up, price negotiation, and order tracking, it simplifies the shopping experience.',['Figma','UI/UX Design','AI Integration'],'https://www.figma.com/design/GxdoT4XcA8dFnMBK4voYLq/SkinOut-2.0?node-id=0-1&t=fS0QTegDogT7mluL-1','assets/skinout.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -617,22 +826,28 @@
         <!-- 6: Krealogi -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/krealogi.png" alt="Krealogi" class="proj-img" />
+            <img src="assets/krealogi.jpg" alt="Krealogi" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--teal">Redesign</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">Krealogi</h3>
-            <p class="proj-desc">Team redesign of Du Anyam's platform — mobile payment UI with vouchers and a modern, user-friendly interface.</p>
+            <p class="proj-desc">Team redesign of Du Anyam's platform — mobile payment UI with vouchers and a modern,
+              user-friendly interface.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">Team Project</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/aoAWNTdx2YtPgy942tXigh/AoL-UXRD-Krealogi---Kelompok-13?node-id=0-1&t=zO3M8rGYYmNCZu8h-1" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/aoAWNTdx2YtPgy942tXigh/AoL-UXRD-Krealogi---Kelompok-13?node-id=0-1&t=zO3M8rGYYmNCZu8h-1"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('Krealogi','In a team of four, I helped redesign Du Anyam\'s platform to support local handicrafts. We built a mobile-friendly payment UI with vouchers and redesigned Krealogi into a more modern, interactive, and user-friendly website.',['Figma','UI/UX Design','Team Project'],'https://www.figma.com/design/aoAWNTdx2YtPgy942tXigh/AoL-UXRD-Krealogi---Kelompok-13?node-id=0-1&t=zO3M8rGYYmNCZu8h-1','assets/krealogi.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('Krealogi','In a team of four, I helped redesign Du Anyam\'s platform to support local handicrafts. We built a mobile-friendly payment UI with vouchers and redesigned Krealogi into a more modern, interactive, and user-friendly website.',['Figma','UI/UX Design','Team Project'],'https://www.figma.com/design/aoAWNTdx2YtPgy942tXigh/AoL-UXRD-Krealogi---Kelompok-13?node-id=0-1&t=zO3M8rGYYmNCZu8h-1','assets/krealogi.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -640,22 +855,28 @@
         <!-- 7: BioCycleXpert -->
         <div class="proj-card">
           <div class="proj-img-wrap">
-            <img src="assets/biocyclexpert.png" alt="BioCycleXpert" class="proj-img" />
+            <img src="assets/biocyclexpert.jpg" alt="BioCycleXpert" class="proj-img" width="841" height="653" loading="lazy" decoding="async" />
             <span class="proj-badge proj-badge--lime">AgriTech</span>
           </div>
           <div class="proj-body">
             <h3 class="proj-title">BioCycleXpert</h3>
-            <p class="proj-desc">Eco-friendly farming system converting substandard crops into livestock feed or organic fertilizer.</p>
+            <p class="proj-desc">Eco-friendly farming system converting substandard crops into livestock feed or organic
+              fertilizer.</p>
             <div class="proj-tags">
               <span class="proj-tag">Figma</span>
               <span class="proj-tag">Sustainability</span>
             </div>
             <div class="proj-footer">
-              <a href="https://www.figma.com/design/wxGBDJZuSz9Ybv2gk3HExb/Project-ISAD-ENTRE-Prototype?node-id=0-1&t=ZWLQHT0rLAFtIUGG-" target="_blank" rel="noopener noreferrer" class="proj-link-btn">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+              <a href="https://www.figma.com/design/wxGBDJZuSz9Ybv2gk3HExb/Project-ISAD-ENTRE-Prototype?node-id=0-1&t=ZWLQHT0rLAFtIUGG-"
+                target="_blank" rel="noopener noreferrer" class="proj-link-btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
+                </svg>
                 Open in Figma
               </a>
-              <button class="proj-details-btn" onclick="openProjectModal('BioCycleXpert','This project promotes a profitable and eco-friendly farming system by converting substandard crops into livestock feed or organic fertilizer. It creates a market for non-standard products and provides training to improve farmers skills.',['Figma','UI/UX Design','Sustainability'],'https://www.figma.com/design/wxGBDJZuSz9Ybv2gk3HExb/Project-ISAD-ENTRE-Prototype?node-id=0-1&t=ZWLQHT0rLAFtIUGG-','assets/biocyclexpert.png')">Details</button>
+              <button class="proj-details-btn"
+                onclick="openProjectModal('BioCycleXpert','This project promotes a profitable and eco-friendly farming system by converting substandard crops into livestock feed or organic fertilizer. It creates a market for non-standard products and provides training to improve farmers skills.',['Figma','UI/UX Design','Sustainability'],'https://www.figma.com/design/wxGBDJZuSz9Ybv2gk3HExb/Project-ISAD-ENTRE-Prototype?node-id=0-1&t=ZWLQHT0rLAFtIUGG-','assets/biocyclexpert.jpg')">Details</button>
             </div>
           </div>
         </div>
@@ -670,11 +891,12 @@
     class="modal fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center z-[9999] p-4 hidden opacity-0 transition-opacity duration-300">
     <div
       class="modal-content bg-white/95 backdrop-blur-md rounded-3xl p-6 md:p-8 max-w-2xl w-full max-h-[90vh] overflow-y-auto transform transition-all duration-300 scale-95 relative"
+      role="dialog" aria-modal="true" aria-labelledby="modalTitle"
       onclick="event.stopPropagation()">
       <!-- Enhanced Close Button -->
       <button
         class="close-btn absolute top-4 right-4 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-gray-400 hover:text-gray-600 hover:bg-white transition-all duration-200 shadow-lg hover:shadow-xl z-10"
-        onclick="closeProjectModal()" aria-label="Close modal">
+        onclick="closeProjectModal()" aria-label="Close project details">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
         </svg>
@@ -701,7 +923,7 @@
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
               d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
           </svg>
-          View Project on Figma
+          <span id="modalLinkText">View Project on Figma</span>
         </a>
       </div>
     </div>
@@ -711,9 +933,6 @@
   <section id="profile" class="section profile py-8">
     <div class="content glass-section max-w-5xl mx-auto px-6 py-8">
       <div class="flex flex-col items-center text-center mb-12 sm:mb-16">
-        <div class="px-4 py-1.5 rounded-full mb-5" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.2); backdrop-filter: blur(12px);">
-          <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-indigo-600">Profile</span>
-        </div>
         <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 text-gray-900">My Profile</h2>
         <p class="text-base sm:text-lg max-w-2xl text-gray-500">Skills, certifications &amp; achievements.</p>
       </div>
@@ -721,7 +940,7 @@
       <!-- ── MY SKILLS ── -->
       <div class="profile-block">
         <div class="profile-block-header">
-          <span class="profile-block-icon" style="background:linear-gradient(135deg,#7c3aed,#4f46e5)">⚡</span>
+          <span class="profile-block-icon" style="background:linear-gradient(135deg,#7c3aed,#4f46e5)"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg></span>
           <h3 class="profile-block-title">My Skills</h3>
         </div>
 
@@ -747,7 +966,8 @@
               <span class="skill-chip skill-chip--green">Problem Solving <span class="skill-lvl">Expert</span></span>
               <span class="skill-chip skill-chip--green">Communication <span class="skill-lvl">Expert</span></span>
               <span class="skill-chip skill-chip--green">Leadership <span class="skill-lvl">Expert</span></span>
-              <span class="skill-chip skill-chip--blue">Analytical Skills <span class="skill-lvl">Intermediate</span></span>
+              <span class="skill-chip skill-chip--blue">Analytical Skills <span
+                  class="skill-lvl">Intermediate</span></span>
               <span class="skill-chip skill-chip--blue">Research <span class="skill-lvl">Intermediate</span></span>
             </div>
             <p class="skill-group-label" style="margin-top:14px">Languages</p>
@@ -762,7 +982,7 @@
       <!-- ── CERTIFICATIONS ── -->
       <div class="profile-block">
         <div class="profile-block-header">
-          <span class="profile-block-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706)">🏅</span>
+          <span class="profile-block-icon" style="background:linear-gradient(135deg,#f59e0b,#d97706)"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg></span>
           <h3 class="profile-block-title">Certifications</h3>
         </div>
 
@@ -778,7 +998,8 @@
               </div>
               <h4 class="cert-title">Introducing SAP ABAP Platform Fundamentals</h4>
               <p class="cert-desc">SAP ABAP Platform Fundamentals Credential.</p>
-              <a href="https://www.credly.com/badges/a9d40017-2dc8-4def-898c-ae1fd0a33130/public_url" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://www.credly.com/badges/a9d40017-2dc8-4def-898c-ae1fd0a33130/public_url" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -792,7 +1013,8 @@
               </div>
               <h4 class="cert-title">Learning Basic ABAP Programming</h4>
               <p class="cert-desc">Fundamentals of ABAP Programming.</p>
-              <a href="https://badger.learning.sap.com/verify/xasul-cugen-pavic-pudal-cipah" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://badger.learning.sap.com/verify/xasul-cugen-pavic-pudal-cipah" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -801,12 +1023,14 @@
             <div class="cert-card-bar" style="background:linear-gradient(90deg,#f59e0b,#fbbf24)"></div>
             <div class="cert-card-body">
               <div class="cert-issuer-row">
-                <span class="cert-issuer-badge" style="background:rgba(245,158,11,0.1);color:#b45309">Life at FMCG</span>
+                <span class="cert-issuer-badge" style="background:rgba(245,158,11,0.1);color:#b45309">Life at
+                  FMCG</span>
                 <span class="cert-date-chip">Nov 2025</span>
               </div>
               <h4 class="cert-title">CCEP Indonesia Bootcamp 2025</h4>
               <p class="cert-desc">Specialization in Supply Chain and exploring all CCEP business processes.</p>
-              <a href="https://credsverse.com/credentials/9fccd7ca-b343-45a4-8808-c0244db65a62" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://credsverse.com/credentials/9fccd7ca-b343-45a4-8808-c0244db65a62" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -820,7 +1044,8 @@
               </div>
               <h4 class="cert-title">ISO 27001: Information Security Management</h4>
               <p class="cert-desc">Information Security Management Systems Certified.</p>
-              <a href="https://www.udemy.com/certificate/UC-74111895-d436-4b0e-a059-b16b8a2c62be/" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://www.udemy.com/certificate/UC-74111895-d436-4b0e-a059-b16b8a2c62be/" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -834,7 +1059,8 @@
               </div>
               <h4 class="cert-title">HackerRank SQL (Basic)</h4>
               <p class="cert-desc">Problem Solving &amp; Queries.</p>
-              <a href="https://www.hackerrank.com/certificates/be43f355f25f" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://www.hackerrank.com/certificates/be43f355f25f" target="_blank" rel="noopener noreferrer"
+                class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -843,12 +1069,14 @@
             <div class="cert-card-bar" style="background:linear-gradient(90deg,#7c3aed,#a78bfa)"></div>
             <div class="cert-card-body">
               <div class="cert-issuer-row">
-                <span class="cert-issuer-badge" style="background:rgba(124,58,237,0.1);color:#6d28d9">SAP Indonesia</span>
+                <span class="cert-issuer-badge" style="background:rgba(124,58,237,0.1);color:#6d28d9">SAP
+                  Indonesia</span>
                 <span class="cert-date-chip">Jan 2025</span>
               </div>
               <h4 class="cert-title">SAP Certified Associate</h4>
               <p class="cert-desc">Business Process Integration with SAP S/4HANA.</p>
-              <a href="https://www.credly.com/badges/9df41037-93ee-4fd4-81bc-410463e1bf1a" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://www.credly.com/badges/9df41037-93ee-4fd4-81bc-410463e1bf1a" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -857,12 +1085,14 @@
             <div class="cert-card-bar" style="background:linear-gradient(90deg,#2563eb,#60a5fa)"></div>
             <div class="cert-card-body">
               <div class="cert-issuer-row">
-                <span class="cert-issuer-badge" style="background:rgba(37,99,235,0.1);color:#1d4ed8">SAP Indonesia</span>
+                <span class="cert-issuer-badge" style="background:rgba(37,99,235,0.1);color:#1d4ed8">SAP
+                  Indonesia</span>
                 <span class="cert-date-chip">Aug 2024</span>
               </div>
               <h4 class="cert-title">SAP Fundamental Using SAP S/4HANA</h4>
               <p class="cert-desc">Certification of Participation.</p>
-              <a href="https://drive.google.com/file/d/1s13uARGF6-OnHhywkrPabCWTaeN0bjGh/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://drive.google.com/file/d/1s13uARGF6-OnHhywkrPabCWTaeN0bjGh/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -876,7 +1106,8 @@
               </div>
               <h4 class="cert-title">Basic Training</h4>
               <p class="cert-desc">Leadership and Personal Development Program.</p>
-              <a href="https://drive.google.com/file/d/1DbU3Ev0BQQF2P_CSPJUwkENeOTIFxiNe/view" target="_blank" rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
+              <a href="https://drive.google.com/file/d/1DbU3Ev0BQQF2P_CSPJUwkENeOTIFxiNe/view" target="_blank"
+                rel="noopener noreferrer" class="cert-link-btn">View Certificate ↗</a>
             </div>
           </div>
 
@@ -886,14 +1117,14 @@
       <!-- ── HONORS & AWARDS ── -->
       <div class="profile-block" style="margin-bottom:0">
         <div class="profile-block-header">
-          <span class="profile-block-icon" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)">🏆</span>
+          <span class="profile-block-icon" style="background:linear-gradient(135deg,#f59e0b,#fbbf24)"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg></span>
           <h3 class="profile-block-title">Honors &amp; Awards</h3>
         </div>
 
         <div class="award-cards-grid">
 
           <div class="award-card">
-            <div class="award-rank">🏅 <span>Awardee</span></div>
+            <div class="award-rank award-rank--awardee"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg><span>Awardee</span></div>
             <div class="award-info">
               <h4 class="award-title">CCEP Indonesia Bootcamp Awardee</h4>
               <p class="award-org">Life at FMCG</p>
@@ -905,7 +1136,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🥇 <span>1st</span></div>
+            <div class="award-rank award-rank--gold"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-medal" aria-hidden="true"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"></path><path d="M11 12 5.12 2.2"></path><path d="m13 12 5.88-9.8"></path><path d="M8 7h8"></path><circle cx="12" cy="17" r="5"></circle><path d="M12 18v-2h-.5"></path></svg><span>1st</span></div>
             <div class="award-info">
               <h4 class="award-title">Gandeng Business Case Competition</h4>
               <p class="award-org">CCEP Indonesia Bootcamp Awardee</p>
@@ -917,7 +1148,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🥈 <span>2nd</span></div>
+            <div class="award-rank award-rank--silver"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-medal" aria-hidden="true"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"></path><path d="M11 12 5.12 2.2"></path><path d="m13 12 5.88-9.8"></path><path d="M8 7h8"></path><circle cx="12" cy="17" r="5"></circle><path d="M12 18v-2h-.5"></path></svg><span>2nd</span></div>
             <div class="award-info">
               <h4 class="award-title">DIG IN HIMSISFO Business IT Case</h4>
               <p class="award-org">Business IT Case Competition</p>
@@ -929,7 +1160,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🥉 <span>3rd</span></div>
+            <div class="award-rank award-rank--bronze"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-medal" aria-hidden="true"><path d="M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15"></path><path d="M11 12 5.12 2.2"></path><path d="m13 12 5.88-9.8"></path><path d="M8 7h8"></path><circle cx="12" cy="17" r="5"></circle><path d="M12 18v-2h-.5"></path></svg><span>3rd</span></div>
             <div class="award-info">
               <h4 class="award-title">SxC International Summit Business Case</h4>
               <p class="award-org">International Business Case Competition</p>
@@ -941,7 +1172,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🎖️ <span>Top 10</span></div>
+            <div class="award-rank award-rank--finalist"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg><span>Top 10</span></div>
             <div class="award-info">
               <h4 class="award-title">Business Case Simulation BRAND UI</h4>
               <p class="award-org">Business Case Competition</p>
@@ -953,7 +1184,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🎖️ <span>Semifinal</span></div>
+            <div class="award-rank award-rank--finalist"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg><span>Semifinal</span></div>
             <div class="award-info">
               <h4 class="award-title">IO FEST UI/UX Competition</h4>
               <p class="award-org">UI/UX Design Competition</p>
@@ -965,7 +1196,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🎖️ <span>Top 7</span></div>
+            <div class="award-rank award-rank--finalist"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg><span>Top 7</span></div>
             <div class="award-info">
               <h4 class="award-title">Business Case PETROLIDA SPE ITS SC</h4>
               <p class="award-org">Business Case Competition</p>
@@ -977,7 +1208,7 @@
           </div>
 
           <div class="award-card">
-            <div class="award-rank">🎖️ <span>Top 20</span></div>
+            <div class="award-rank award-rank--finalist"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path><circle cx="12" cy="8" r="6"></circle></svg><span>Top 20</span></div>
             <div class="award-info">
               <h4 class="award-title">LEAP MINI CASE CHALLENGE with GOKS! LINE</h4>
               <p class="award-org">Business Case Competition</p>
@@ -999,51 +1230,75 @@
   <section id="contact" class="section py-16 relative overflow-hidden">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col items-center text-center mb-12 sm:mb-16">
-        <div class="px-4 py-1.5 rounded-full mb-5" style="background: rgba(79, 70, 229, 0.08); border: 1px solid rgba(79, 70, 229, 0.2); backdrop-filter: blur(12px);">
-          <span class="text-[10px] font-bold uppercase tracking-[0.3em] text-indigo-600">Contact</span>
-        </div>
         <h2 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight mb-4 text-gray-900">Get In Touch</h2>
-        <p class="text-base sm:text-lg max-w-3xl text-gray-500">I'm eager to bring my expertise in business analysis and SAP integration to your team. Let's connect and explore how we can build innovative solutions together.</p>
+        <p class="text-base sm:text-lg max-w-3xl text-gray-500">I'm eager to bring my expertise in business analysis and
+          SAP integration to your team. Let's connect and explore how we can build innovative solutions together.</p>
       </div>
 
       <div class="grid lg:grid-cols-5 gap-6 lg:gap-8">
         <!-- Left: Connect (Email, LinkedIn, CV) -->
         <div class="lg:col-span-2">
-          <div class="bg-white/80 border border-purple-100 rounded-2xl p-6 sm:p-8 lg:p-10 h-full shadow-[0_8px_30px_rgba(124,58,237,0.1)] backdrop-blur-md">
+          <div
+            class="bg-white/80 border border-purple-100 rounded-2xl p-6 sm:p-8 lg:p-10 h-full shadow-[0_8px_30px_rgba(124,58,237,0.1)] backdrop-blur-md">
             <h3 class="text-xl font-bold mb-2 text-gray-900">Let's Connect</h3>
             <p class="text-sm text-gray-500 mb-8">Available for new opportunities and collaborations.</p>
 
             <div class="space-y-6">
               <!-- Email -->
               <a href="mailto:rahmathanif.work@gmail.com" class="flex items-start gap-4 group">
-                <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                <div
+                  class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-mail">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
                 </div>
                 <div>
-                  <div class="text-[10px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-400">Email</div>
-                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">rahmathanif.work@gmail.com</div>
+                  <div class="text-[11px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-500">Email</div>
+                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">
+                    rahmathanif.work@gmail.com</div>
                 </div>
               </a>
 
               <!-- LinkedIn -->
-              <a href="https://linkedin.com/in/rahmathanifmahasetyaputra" target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 group">
-                <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
-                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
+              <a href="https://linkedin.com/in/rahmathanifmahasetyaputra" target="_blank" rel="noopener noreferrer"
+                class="flex items-start gap-4 group">
+                <div
+                  class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="18" height="18">
+                    <path fill="currentColor"
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z">
+                    </path>
+                  </svg>
                 </div>
                 <div>
-                  <div class="text-[10px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-400">LinkedIn</div>
-                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">Rahmat Hanif Mahasetyaputra</div>
+                  <div class="text-[11px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-500">LinkedIn</div>
+                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">Rahmat
+                    Hanif Mahasetyaputra</div>
                 </div>
               </a>
 
               <!-- CV / Resume -->
-              <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 group">
-                <div class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-text"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>
+              <a href="https://drive.google.com/file/d/10x-3DjpsCpm17NEZvAZQpZABKvSbAcFf/view?usp=sharing"
+                target="_blank" rel="noopener noreferrer" class="flex items-start gap-4 group">
+                <div
+                  class="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0 bg-indigo-50 border border-indigo-100 text-indigo-600 group-hover:bg-indigo-100 group-hover:scale-110 transition-all">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-file-text">
+                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                    <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                    <path d="M10 9H8"></path>
+                    <path d="M16 13H8"></path>
+                    <path d="M16 17H8"></path>
+                  </svg>
                 </div>
                 <div>
-                  <div class="text-[10px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-400">Resume / CV</div>
-                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">View and Download</div>
+                  <div class="text-[11px] font-bold uppercase tracking-[0.2em] mb-1 text-gray-500">Resume / CV</div>
+                  <div class="text-sm font-semibold text-gray-800 group-hover:text-indigo-600 transition-colors">View
+                    and Download</div>
                 </div>
               </a>
             </div>
@@ -1052,29 +1307,49 @@
 
         <!-- Right: Form -->
         <div class="lg:col-span-3">
-          <form action="mailto:rahmathanif.work@gmail.com" method="post" enctype="text/plain" class="bg-white/80 border border-purple-100 rounded-2xl p-6 sm:p-8 lg:p-10 space-y-6 shadow-[0_8px_30px_rgba(124,58,237,0.1)] backdrop-blur-md">
+          <form action="mailto:rahmathanif.work@gmail.com" method="post" enctype="text/plain"
+            class="bg-white/80 border border-purple-100 rounded-2xl p-6 sm:p-8 lg:p-10 space-y-6 shadow-[0_8px_30px_rgba(124,58,237,0.1)] backdrop-blur-md">
             <div class="grid sm:grid-cols-2 gap-5">
               <div>
-                <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500">Name</label>
-                <input type="text" name="Name" placeholder="John Doe" class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all" required>
+                <label class="block text-[11px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500" for="contact-name">Name</label>
+                <input type="text" name="Name" id="contact-name" autocomplete="name" placeholder="John Doe"
+                  class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all"
+                  required>
               </div>
               <div>
-                <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500">Email</label>
-                <input type="email" name="Email" placeholder="you@example.com" class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all" required>
+                <label class="block text-[11px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500" for="contact-email">Email</label>
+                <input type="email" name="Email" id="contact-email" autocomplete="email" placeholder="you@example.com"
+                  class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all"
+                  required>
               </div>
             </div>
             <div>
-              <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500">Subject</label>
-              <input type="text" name="Subject" placeholder="Project inquiry" class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all" required>
+              <label class="block text-[11px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500" for="contact-subject">Subject</label>
+              <input type="text" name="Subject" id="contact-subject" placeholder="Project inquiry"
+                class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all"
+                required>
             </div>
             <div>
-              <label class="block text-[10px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500">Message</label>
-              <textarea name="Message" rows="5" placeholder="Tell me about your project..." class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all resize-y min-h-[140px]" required></textarea>
+              <label class="block text-[11px] font-bold uppercase tracking-[0.2em] mb-2 text-gray-500" for="contact-message">Message</label>
+              <textarea name="Message" id="contact-message" rows="5" placeholder="Tell me about your project..."
+                class="w-full bg-white/50 border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all resize-y min-h-[140px]"
+                required></textarea>
             </div>
-            <button type="submit" class="w-full bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-600 hover:to-indigo-700 text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 transition-all group shadow-lg shadow-indigo-500/30">
+            <button type="submit"
+              class="w-full bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-600 hover:to-indigo-700 text-white font-bold py-3 px-6 rounded-xl flex items-center justify-center gap-2 transition-all group shadow-lg shadow-indigo-500/30">
               <span>Send Message</span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-send transition-transform group-hover:translate-x-1 group-hover:-translate-y-1">
+                <path
+                  d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z">
+                </path>
+                <path d="m21.854 2.147-10.94 10.939"></path>
+              </svg>
             </button>
+            <p class="text-xs text-center text-gray-500">
+              This opens your email app.
+            </p>
           </form>
         </div>
       </div>
